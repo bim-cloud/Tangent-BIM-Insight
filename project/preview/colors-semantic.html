@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><link rel="stylesheet" href="../colors_and_type.css"><style>
+html,body{margin:0;padding:0;background:var(--bg-app);font-family:var(--font-sans);}
+body{box-sizing:border-box;padding:18px;width:700px;overflow:hidden;}
+.row{display:flex;gap:10px;flex-wrap:wrap;}
+.col{display:flex;flex-direction:column;gap:8px;}
+.sw{flex:1;min-width:0;border-radius:6px;border:1px solid var(--border);overflow:hidden;background:#fff;}
+.sw .ch{height:54px;display:flex;align-items:flex-end;padding:6px 9px;color:#fff;font-family:var(--font-mono);font-size:10px;font-weight:600;}
+.sw.lt .ch{color:var(--fg-1);}
+.sw .mt{padding:6px 9px;font-size:10.5px;color:var(--fg-3);line-height:1.35;}
+.sw .mt b{color:var(--fg-1);font-weight:600;display:block;}
+.note{font-size:10px;color:var(--fg-4);margin-top:8px;}
+</style></head><body><div class="row">
+    <div class="sw">
+      <div class="ch" style="background:#059669">#059669</div>
+      <div class="mt"><b>success-500</b>logged in</div>
+    </div>
+    <div class="sw">
+      <div class="ch" style="background:#E11D48">#E11D48</div>
+      <div class="mt"><b>danger-500</b>logged out</div>
+    </div>
+    <div class="sw">
+      <div class="ch" style="background:#D97706">#D97706</div>
+      <div class="mt"><b>warning-500</b>idle, shared ID</div>
+    </div>
+    <div class="sw">
+      <div class="ch" style="background:#7C3AED">#7C3AED</div>
+      <div class="mt"><b>admin-500</b>admin features</div>
+    </div></div><div class="row">
+    <div class="sw lt">
+      <div class="ch" style="background:#F0FDF4">#F0FDF4</div>
+      <div class="mt"><b>success-50</b>active row tint</div>
+    </div>
+    <div class="sw lt">
+      <div class="ch" style="background:#FEF2F2">#FEF2F2</div>
+      <div class="mt"><b>danger-50</b>danger button bg</div>
+    </div>
+    <div class="sw lt">
+      <div class="ch" style="background:#FFFBEB">#FFFBEB</div>
+      <div class="mt"><b>warning-50</b>idle row tint</div>
+    </div>
+    <div class="sw lt">
+      <div class="ch" style="background:#F5F3FF">#F5F3FF</div>
+      <div class="mt"><b>admin-50</b>meeting row tint</div>
+    </div></div></body></html>

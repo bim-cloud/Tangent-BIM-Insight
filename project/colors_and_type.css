@@ -1,0 +1,223 @@
+/* ============================================================
+   Tangent BIM Insight — Colors & Type
+   Pulled from App.xaml + Views/MainWindow.xaml + sub-windows.
+   ============================================================ */
+
+/* Webfonts — Inter approximates the WPF default Segoe UI;
+   JetBrains Mono substitutes for Consolas in tabular columns.
+   Both loaded from Google Fonts CDN. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* ---------- BRAND ---------- */
+  --brand-cyan:        #29ABE2;   /* Tangent logo cyan box */
+  --brand-cyan-deep:   #1E8DBE;
+  --brand-ink:         #111111;   /* Logo "T" + wordmark */
+
+  /* ---------- PRIMARY (App accent — Design C Blue) ---------- */
+  --primary-50:  #EBF0FF;
+  --primary-100: #DBEAFE;
+  --primary-500: #2563EB;        /* PrimaryColor */
+  --primary-600: #1D4ED8;        /* PrimaryDarkColor / hover */
+  --primary-700: #1E40AF;        /* pressed */
+
+  /* ---------- HEADER GRADIENT (deep navy) ---------- */
+  --nav-1: #1E3A5F;
+  --nav-2: #0F2744;
+  --nav-3: #162D50;
+  --nav-chip-bg:     #1A3050;
+  --nav-chip-bg-2:   #1A3B5C;
+  --nav-chip-border: #1F3A5A;
+  --nav-chip-border-2:#2A5580;
+  --nav-text-muted:  #5A7A96;
+  --nav-text:        #8EAEC8;
+  --nav-text-bright: #5EAFD6;
+
+  /* ---------- ONBOARDING GRADIENT (cyan) ---------- */
+  --onboard-1: #00B4D8;
+  --onboard-2: #0096C7;
+  --onboard-text: #E0F7FA;
+  --onboard-cta:  #2596BE;       /* Admin login accent */
+
+  /* ---------- SEMANTIC ---------- */
+  --success-50:  #F0FDF4;
+  --success-100: #D1FAE5;
+  --success-500: #059669;        /* SuccessColor */
+  --success-600: #15803D;
+  --success-dot: #34D399;
+
+  --danger-50:   #FEF2F2;
+  --danger-100:  #FECACA;
+  --danger-500:  #E11D48;        /* DangerColor */
+  --danger-dot:  #F87185;
+
+  --warning-50:  #FFFBEB;
+  --warning-500: #D97706;        /* WarningColor */
+  --warning-700: #B45309;
+
+  --admin-50:  #F5F3FF;
+  --admin-500: #7C3AED;          /* AdminColor */
+
+  /* ---------- NEUTRALS (slate) ---------- */
+  --bg-app:    #F4F6FB;          /* MainWindow background */
+  --bg-app-2:  #F5F7FA;          /* Detail window background */
+  --bg-input:  #F7F8FC;
+  --bg-zebra:  #FAFBFE;
+  --bg-hover:  #F8FAFF;
+  --bg-header: #EEF1F8;          /* DataGrid column header / card title bar */
+
+  --surface:   #FFFFFF;          /* Cards, surfaces */
+  --surface-elevated: #FFFFFF;
+
+  --border:        #E8EBF2;      /* Card border */
+  --border-strong: #D8DCE6;      /* Input border */
+  --border-grid:   #F1F3F9;      /* DataGrid horizontal lines */
+
+  --fg-1: #0F172A;               /* Primary text */
+  --fg-2: #334155;               /* Secondary text / button text */
+  --fg-3: #64748B;               /* Tertiary / labels */
+  --fg-4: #94A3B8;               /* Quaternary / disabled */
+  --fg-disabled: #CBD5E1;
+
+  /* ---------- RADII ---------- */
+  --radius-sm: 4px;              /* Legacy buttons (App.xaml) */
+  --radius-md: 6px;              /* Buttons, inputs */
+  --radius-lg: 8px;              /* Detail-window cards, onboarding inputs */
+  --radius-xl: 10px;             /* Session strip, Revit chip rail */
+  --radius-2xl: 12px;            /* Cards, modal frames */
+  --radius-full: 9999px;
+
+  /* ---------- SHADOWS ---------- */
+  --shadow-card:    0 1px 4px rgba(0,0,0,0.04);
+  --shadow-button:  0 1px 3px rgba(0,0,0,0.06);
+  --shadow-header:  0 2px 8px rgba(0,0,0,0.12);
+  --shadow-detail-card: 0 2px 8px rgba(0,0,0,0.15);
+  --shadow-modal:   0 5px 20px rgba(0,0,0,0.30);
+
+  /* ---------- SPACING SCALE ---------- */
+  --space-1: 4px;
+  --space-2: 6px;
+  --space-3: 8px;
+  --space-4: 10px;
+  --space-5: 12px;
+  --space-6: 14px;
+  --space-7: 16px;
+  --space-8: 18px;
+  --space-9: 20px;
+  --space-10: 24px;
+  --space-12: 32px;
+
+  /* ---------- TYPE — FAMILIES ---------- */
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', 'SF Mono', Menlo, monospace;
+
+  /* ---------- TYPE — RAW SIZES (matches XAML FontSize values) ---------- */
+  --fs-display: 28px;            /* Welcome heading */
+  --fs-h1:      22px;            /* Detail window user name */
+  --fs-h2:      18px;            /* Admin login title */
+  --fs-h3:      16px;            /* Section title in cards */
+  --fs-h4:      14px;            /* Header brand text */
+  --fs-body:    13px;            /* Section header in toolbar */
+  --fs-body-sm: 12.5px;          /* Inputs */
+  --fs-meta:    12px;            /* Tab labels, body small */
+  --fs-meta-sm: 11.5px;          /* Buttons, in-card labels */
+  --fs-caption: 11px;            /* Status pills, footer */
+  --fs-tiny:    10px;            /* DataGrid column header */
+  --fs-micro:   10.5px;          /* Mono machine-id cells */
+
+  /* ---------- TYPE — WEIGHTS ---------- */
+  --w-regular:  400;
+  --w-medium:   500;
+  --w-semibold: 600;
+  --w-bold:     700;
+
+  /* ---------- TYPE — LINE HEIGHTS ---------- */
+  --lh-tight:  1.15;
+  --lh-snug:   1.3;
+  --lh-normal: 1.5;
+}
+
+/* ============================================================
+   SEMANTIC TYPOGRAPHY CLASSES
+   ============================================================ */
+body, .ds-body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-meta);
+  font-weight: var(--w-regular);
+  color: var(--fg-1);
+  line-height: var(--lh-normal);
+  background: var(--bg-app);
+}
+
+.ds-display {
+  font-size: var(--fs-display);
+  font-weight: var(--w-bold);
+  line-height: var(--lh-tight);
+  color: #FFFFFF;
+}
+.ds-h1 {
+  font-size: var(--fs-h1);
+  font-weight: var(--w-bold);
+  color: var(--fg-1);
+  line-height: var(--lh-tight);
+}
+.ds-h2 {
+  font-size: var(--fs-h2);
+  font-weight: var(--w-bold);
+  color: var(--onboard-cta);
+  line-height: var(--lh-snug);
+}
+.ds-h3 {
+  font-size: var(--fs-h3);
+  font-weight: var(--w-semibold);
+  color: var(--fg-2);
+}
+.ds-card-title {
+  font-size: var(--fs-h4);
+  font-weight: var(--w-bold);
+  color: var(--primary-500);
+}
+.ds-section-title {
+  font-size: var(--fs-body);
+  font-weight: var(--w-semibold);
+  color: var(--primary-500);
+}
+.ds-card-bar {
+  /* The grey bar that sits at the top of grouped cards (e.g. "📊 Hourly Activity Breakdown") */
+  font-size: var(--fs-caption);
+  font-weight: var(--w-semibold);
+  color: var(--fg-3);
+  text-transform: none;
+}
+.ds-label {
+  /* Form labels — ALL CAPS small */
+  font-size: var(--fs-tiny);
+  font-weight: var(--w-semibold);
+  color: var(--fg-3);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.ds-grid-header {
+  font-size: var(--fs-tiny);
+  font-weight: var(--w-semibold);
+  color: var(--fg-3);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.ds-body-text {
+  font-size: var(--fs-meta);
+  color: var(--fg-2);
+}
+.ds-meta {
+  font-size: var(--fs-caption);
+  color: var(--fg-4);
+}
+.ds-mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-micro);
+  color: var(--fg-4);
+}
+.ds-button-text {
+  font-size: var(--fs-meta-sm);
+  font-weight: var(--w-medium);
+}

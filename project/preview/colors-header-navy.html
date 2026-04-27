@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><link rel="stylesheet" href="../colors_and_type.css"><style>
+html,body{margin:0;padding:0;background:var(--bg-app);font-family:var(--font-sans);}
+body{box-sizing:border-box;padding:18px;width:700px;overflow:hidden;}
+.row{display:flex;gap:10px;flex-wrap:wrap;}
+.col{display:flex;flex-direction:column;gap:8px;}
+.sw{flex:1;min-width:0;border-radius:6px;border:1px solid var(--border);overflow:hidden;background:#fff;}
+.sw .ch{height:54px;display:flex;align-items:flex-end;padding:6px 9px;color:#fff;font-family:var(--font-mono);font-size:10px;font-weight:600;}
+.sw.lt .ch{color:var(--fg-1);}
+.sw .mt{padding:6px 9px;font-size:10.5px;color:var(--fg-3);line-height:1.35;}
+.sw .mt b{color:var(--fg-1);font-weight:600;display:block;}
+.note{font-size:10px;color:var(--fg-4);margin-top:8px;}
+</style></head><body><div class="row">
+    <div class="sw">
+      <div class="ch" style="background:#1E3A5F">#1E3A5F</div>
+      <div class="mt"><b>nav-1</b>header gradient start</div>
+    </div>
+    <div class="sw">
+      <div class="ch" style="background:#0F2744">#0F2744</div>
+      <div class="mt"><b>nav-2</b>gradient mid</div>
+    </div>
+    <div class="sw">
+      <div class="ch" style="background:#162D50">#162D50</div>
+      <div class="mt"><b>nav-3</b>gradient end</div>
+    </div>
+    <div class="sw">
+      <div class="ch" style="background:#1A3050">#1A3050</div>
+      <div class="mt"><b>nav-chip-bg</b>on-dark chips</div>
+    </div>
+    <div class="sw">
+      <div class="ch" style="background:#1F3A5A">#1F3A5A</div>
+      <div class="mt"><b>nav-chip-border</b>chip border</div>
+    </div></div><div style="margin-top:10px;height:42px;border-radius:8px;background:linear-gradient(90deg,#1E3A5F 0%, #0F2744 40%, #162D50 100%);display:flex;align-items:center;padding:0 14px;color:#8EAEC8;font-size:11px;font-weight:600;">Header gradient (linear, 0% → 40% → 100%)</div></body></html>

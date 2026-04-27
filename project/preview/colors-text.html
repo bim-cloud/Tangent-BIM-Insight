@@ -1,0 +1,21 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><link rel="stylesheet" href="../colors_and_type.css"><style>
+html,body{margin:0;padding:0;background:var(--bg-app);font-family:var(--font-sans);}
+body{box-sizing:border-box;padding:18px;width:700px;overflow:hidden;}
+.row{display:flex;gap:10px;flex-wrap:wrap;}
+.col{display:flex;flex-direction:column;gap:8px;}
+.sw{flex:1;min-width:0;border-radius:6px;border:1px solid var(--border);overflow:hidden;background:#fff;}
+.sw .ch{height:54px;display:flex;align-items:flex-end;padding:6px 9px;color:#fff;font-family:var(--font-mono);font-size:10px;font-weight:600;}
+.sw.lt .ch{color:var(--fg-1);}
+.sw .mt{padding:6px 9px;font-size:10.5px;color:var(--fg-3);line-height:1.35;}
+.sw .mt b{color:var(--fg-1);font-weight:600;display:block;}
+.note{font-size:10px;color:var(--fg-4);margin-top:8px;}
+</style></head><body>
+<div style="display:flex;flex-direction:column;gap:6px;background:white;padding:14px;border-radius:8px;border:1px solid var(--border);">
+  <div style="color:#0F172A;font-size:14px;font-weight:600;">fg-1 #0F172A — primary text, headings, hero numbers</div>
+  <div style="color:#334155;font-size:13px;">fg-2 #334155 — secondary text, button face on white</div>
+  <div style="color:#64748B;font-size:12px;">fg-3 #64748B — labels, card-bar titles, tertiary text</div>
+  <div style="color:#94A3B8;font-size:11px;">fg-4 #94A3B8 — quaternary, meta, last-updated</div>
+  <div style="color:#CBD5E1;font-size:11px;">fg-disabled #CBD5E1 — disabled button text</div>
+  <div style="color:#D8DCE6;font-size:11px;">border-strong #D8DCE6 — input borders</div>
+  <div style="color:#E8EBF2;font-size:11px;background:#F4F6FB;padding:2px 4px;border-radius:3px;display:inline-block;width:fit-content;">border #E8EBF2 — card borders (shown on canvas)</div>
+</div></body></html>

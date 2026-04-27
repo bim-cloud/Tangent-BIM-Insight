@@ -1,0 +1,92 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><link rel="stylesheet" href="../colors_and_type.css"><style>
+html,body{margin:0;padding:0;background:var(--bg-app);font-family:var(--font-sans);}
+body{box-sizing:border-box;padding:18px;width:700px;overflow:hidden;}
+.btn-pri{background:#2563EB;color:#fff;border:0;border-radius:6px;padding:6px 12px;font-size:11.5px;font-weight:500;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.06);font-family:inherit;}
+.btn-pri:hover{background:#1D4ED8;}
+.btn-pri:disabled{background:#CBD5E1;color:#94A3B8;cursor:not-allowed;}
+.btn-sec{background:#fff;color:#334155;border:1px solid #D8DCE6;border-radius:6px;padding:6px 12px;font-size:11.5px;font-weight:500;cursor:pointer;font-family:inherit;}
+.btn-sec:hover{border-color:#2563EB;color:#2563EB;background:#EBF0FF;}
+.btn-dng{background:#FEF2F2;color:#E11D48;border:1px solid #FECACA;border-radius:6px;padding:6px 12px;font-size:11.5px;font-weight:500;cursor:pointer;font-family:inherit;}
+.btn-dng:hover{background:#E11D48;color:#fff;}
+.btn-suc{background:#059669;color:#fff;border:0;border-radius:6px;padding:6px 12px;font-size:11.5px;font-weight:500;font-family:inherit;}
+.btn-adm{background:#7C3AED;color:#fff;border:0;border-radius:6px;padding:6px 12px;font-size:11.5px;font-weight:500;font-family:inherit;}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px;}
+.row:last-child{margin-bottom:0;}
+.lbl{font-family:var(--font-mono);font-size:10px;color:#94A3B8;width:70px;}
+.card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:14px;box-shadow:0 1px 4px rgba(0,0,0,.04);}
+</style></head><body><div style="background:#fff;border:1px solid var(--border);border-radius:12px;padding:14px;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;">
+<div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">👥</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Profiles / Team</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">📊</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Status / Charts</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">📋</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">History</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">📁</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Projects</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">⏱️</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Time Tracking</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">🔄</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Refresh</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">📥</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Export</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">💾</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Save</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">➕</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Add</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">🗑️</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Delete</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">🔐</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Auth</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">🔓</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Login</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">🔒</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Locked</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">🌐</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Web</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">⬆️</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Update</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">📅</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Date</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">📄</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Revit file</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">🕐</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Hourly</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">👋</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Welcome</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">↩️</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Reset</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">✅</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Logged in</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">❌</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Logged out</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">🟢</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Active</span>
+</div><div style="background:#F7F8FC;border:1px solid #E8EBF2;border-radius:6px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:4px;">
+  <span style="font-size:18px;line-height:1;">⚠</span>
+  <span style="font-size:9.5px;color:#64748B;text-align:center;">Warning</span>
+</div>
+</div>
+<div style="margin-top:8px;font-size:10.5px;color:#94A3B8;">Emoji is the icon system — always inline before the text label, never alone on a button.</div></body></html>
